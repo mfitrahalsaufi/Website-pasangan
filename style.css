@@ -1,0 +1,117 @@
+
+/* TEMA ROMANTIS PINK PASTEL */
+
+:root {
+    --pink: #f8dce8;
+    --rose: #b76e79;
+    --dark-rose: #874b5b;
+    --cream: #fff1d6;
+    --white: #ffffff;
+    --text: #654653;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #fff1f5,
+        #f8dce8,
+        #fff1d6
+    ) !important;
+    color: var(--text) !important;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.site-header {
+    background: rgba(255, 241, 245, 0.95) !important;
+    border-bottom: 1px solid #e8c7d8;
+}
+
+.brand,
+.nav-links a {
+    color: var(--dark-rose) !important;
+}
+
+section {
+    background-color: transparent !important;
+}
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #f8dce8,
+        #fff1d6
+    ) !important;
+    border-radius: 25px;
+}
+
+h1, h2, h3 {
+    color: var(--dark-rose) !important;
+}
+
+p {
+    color: var(--text);
+}
+
+.card,
+.commitment-card,
+.reflection-card,
+.letter-card,
+.feature-card {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border: 1px solid #edc6d7 !important;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(183, 110, 121, 0.12);
+}
+
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        #d88da8,
+        #b76e79
+    ) !important;
+    color: white !important;
+    border: none;
+}
+
+.btn-outline {
+    border: 1px solid #b76e79 !important;
+    color: #874b5b !important;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+    filter: brightness(1.05);
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+input,
+textarea {
+    background: #fff9fb !important;
+    color: #654653 !important;
+    border: 1px solid #e8b9cd !important;
+    border-radius: 10px;
+}
+
+footer {
+    background: #f1cbd9 !important;
+    color: #654653 !important;
+    padding: 25px;
+}
+
+::selection {
+    background: #e8b9cd;
+    color: #654653;
+}
