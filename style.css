@@ -726,3 +726,383 @@ button {
     flex-direction: column;
   }
 }
+
+/* PERBAIKAN TATA LETAK WEBSITE */
+
+.container {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+.narrow-container {
+    max-width: 800px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1150px;
+    min-height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    margin: 20px 0;
+}
+
+.hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-meta {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.memory-deck {
+    position: relative;
+    min-height: 380px;
+}
+
+.polaroid-card {
+    position: absolute;
+    width: 250px;
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #75445625;
+}
+
+.card-back {
+    top: 30px;
+    left: 0;
+    transform: rotate(-7deg);
+}
+
+.card-front {
+    top: 65px;
+    right: 0;
+    transform: rotate(6deg);
+}
+
+.polaroid-art {
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.art-warm {
+    background: linear-gradient(135deg,#ffe3bd,#e9a7a9);
+}
+
+.art-rose {
+    background: linear-gradient(135deg,#d88da8,#87566c);
+    color: white;
+}
+
+.art-quote {
+    font-size: 20px;
+}
+
+.polaroid-footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 12px;
+}
+
+.timeline-grid,
+.commitments-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.timeline-item,
+.commitment-card,
+.readiness-meter-card,
+.check-card,
+.decision-box {
+    background: #ffffffdf;
+    border: 1px solid #edc6d7;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 25px #75445615;
+}
+
+.commitment-card {
+    text-align: left;
+    color: #654653;
+    cursor: pointer;
+}
+
+.commitment-card.active {
+    background: #f6d6e2;
+    border-color: #b76e79;
+}
+
+.readiness-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.readiness-list {
+    display: grid;
+    gap: 12px;
+}
+
+.check-card {
+    display: flex;
+    gap: 12px;
+}
+
+.meter-bar {
+    height: 12px;
+    background: #f2dce5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.meter-fill {
+    height: 100%;
+    background: #b76e79;
+    transition: width .3s;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.section-title {
+    color: #874b5b;
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 38px;
+}
+
+.envelope-card {
+    background: #f4cbd9;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.letter-paper {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.decision-box {
+    text-align: center;
+    padding: 40px;
+}
+
+.decision-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.response-panel {
+    background: #fff5f8;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.modal-backdrop[hidden],
+.letter-paper[hidden],
+.response-panel[hidden] {
+    display: none !important;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #40233099;
+    display: grid;
+    place-items: center;
+    padding: 15px;
+}
+
+.modal-card {
+    background: white;
+    width: min(700px,100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: grid;
+    gap: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+}
+
+.site-footer {
+    padding: 30px 0;
+    background: #edc6d7;
+}
+
+.footer-inner,
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+@media(max-width:800px) {
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .nav-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        border: 0;
+        background: transparent;
+        padding: 10px;
+    }
+
+    .nav-toggle span {
+        width: 24px;
+        height: 2px;
+        background: #874b5b;
+    }
+
+    .nav-menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 0;
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+    }
+
+    .hero-grid,
+    .readiness-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-grid,
+    .commitments-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .memory-deck {
+        min-height: 350px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:480px) {
+    .polaroid-card {
+        width: 210px;
+    }
+
+    .hero-title {
+        font-size: 36px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+}
